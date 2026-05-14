@@ -2,23 +2,28 @@ import { ApiProperty } from '@nestjs/swagger';
 
 export class CreateReservationDto {
   @ApiProperty()
-  carId: number;
+  carId!: number;
 
   @ApiProperty()
-  customerName: string;
+  customerName!: string;
 
   @ApiProperty()
-  phone: string;
+  phone!: string;
 
   @ApiProperty()
-  pickupLocation: string;
+  email!: string;
 
   @ApiProperty()
-  startDate: string;
+  pickupLocation!: string;
 
   @ApiProperty()
-  endDate: string;
+  startDate!: string;
 
   @ApiProperty()
-  status: string;
+  endDate!: string;
+
+  @ApiProperty()
+  status!: string;
+
+
 }

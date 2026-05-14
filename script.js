@@ -125,23 +125,44 @@ function setupFilters() {
 function setupBooking() {
   const select = document.getElementById("carSelect");
 
-  if (select) {
-    select.innerHTML = cars
-      .map(
-        (car) => `
-            <option value="${car.name}">
-                ${car.name} - od ${car.prices["15+ dni"]} zł/dzień
-            </option>
-        `,
-      )
-      .join("");
+const params = new URLSearchParams(location.search);
+const category = params.get("category");
+const pickupFromUrl = params.get("pickup");
+const startFromUrl = params.get("start");
+const endFromUrl = params.get("end");
+const auto = params.get("auto");
 
-    const auto = new URLSearchParams(location.search).get("auto");
+const availableCars = category
+  ? cars.filter((car) => car.category === category)
+  : cars;
 
-    if (auto) {
-      select.value = auto;
-    }
+if (select) {
+  select.innerHTML = availableCars
+    .map(
+      (car) => `
+        <option value="${car.name}">
+            ${car.name} - od ${car.prices["15+ dni"]} zł/dzień
+        </option>
+    `,
+    )
+    .join("");
+
+  if (auto) {
+    select.value = auto;
   }
+}
+
+if (pickupFromUrl) {
+  document.getElementById("pickup").value = pickupFromUrl;
+}
+
+if (startFromUrl) {
+  document.getElementById("dateStart").value = startFromUrl;
+}
+
+if (endFromUrl) {
+  document.getElementById("dateEnd").value = endFromUrl;
+}
 
   const form = document.getElementById("bookingForm");
 
@@ -194,6 +215,7 @@ form.addEventListener("submit", (event) => {
       carId: car.id,
       customerName: document.getElementById("customerName").value,
       phone: document.getElementById("phone").value,
+      email: document.getElementById("email").value,
       pickupLocation: pickup,
       startDate: document.getElementById("dateStart").value,
       endDate: document.getElementById("dateEnd").value,
@@ -248,6 +270,29 @@ function setupContactForm() {
       });
   });
 }
+function setupQuickReservation() {
+  const button = document.getElementById("quickReservationBtn");
+
+  if (!button) {
+    return;
+  }
+
+  button.addEventListener("click", () => {
+    const category = document.getElementById("quickCategory").value;
+    const pickup = document.getElementById("quickPickup").value;
+    const start = document.getElementById("quickStart").value;
+    const end = document.getElementById("quickEnd").value;
+
+    const params = new URLSearchParams();
+
+    if (category) params.set("category", category);
+    if (pickup) params.set("pickup", pickup);
+    if (start) params.set("start", start);
+    if (end) params.set("end", end);
+
+    window.location.href = `rezerwacja.html?${params.toString()}`;
+  });
+}
 document.addEventListener("DOMContentLoaded", async () => {
   const response = await fetch("http://localhost:3000/cars");
   const data = await response.json();
@@ -267,4 +312,5 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupFilters();
   setupBooking();
   setupContactForm();
+  setupQuickReservation();
 });

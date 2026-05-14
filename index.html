@@ -50,29 +50,38 @@
 
             <div class="booking-box">
                 <h2>Szybka rezerwacja</h2>
+                <form class="form-grid">
 
-                <form class="form-grid" action="rezerwacja.html">
-                    <select name="typ">
-                        <option>Samochód miejski</option>
-                        <option>Kompakt</option>
-                        <option>SUV</option>
-                        <option>Premium</option>
-                        <option>Dostawczy / Bus</option>
-                    </select>
+    <select id="quickCategory">
+        <option value="">Wybierz typ auta</option>
+        <option value="Miejskie">Samochód miejski</option>
+        <option value="Kompakt">Kompakt</option>
+        <option value="SUV">SUV</option>
+        <option value="Premium">Premium</option>
+        <option value="Dostawcze">Dostawczy / Bus</option>
+    </select>
 
-                    <input type="text" placeholder="Miejsce odbioru, np. Rzeszów">
+    <input
+        id="quickPickup"
+        type="text"
+        placeholder="Miejsce odbioru, np. Rzeszów"
+    >
 
-                    <input type="date" placeholder="Data odbioru">
+    <input id="quickStart" type="date">
 
-                    <input type="date" placeholder="Data zwrotu">
+    <input id="quickEnd" type="date">
 
-                    <button class="btn dark">
-                        Przejdź do rezerwacji
-                    </button>
-                </form>
-            </div>
+    <button
+        type="button"
+        id="quickReservationBtn"
+        class="btn dark"
+    >
+        Przejdź do rezerwacji
+    </button>
 
-        </div>
+    </form>
+</div>
+</div>
     </section>
 
     <section class="section">
