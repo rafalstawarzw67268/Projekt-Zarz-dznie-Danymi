@@ -21,11 +21,20 @@ System backendowy i frontendowy wypożyczalni samochodów.
 ## Endpointy
 GET /cars
 GET /cars/:id
-POST /reservations
+POST /cars
+PUT /cars/:id
+DELETE /cars/:id
+
+GET /categories
+
 GET /reservations
+GET /reservations/:id
+POST /reservations
 PUT /reservations/:id
 DELETE /reservations/:id
+
 POST /contact
+GET /contact
 
 ## Uruchomienie projektu
 
@@ -33,19 +42,17 @@ POST /contact
 Uruchomić przez Live Server.
 
 ### Backend
+npm install
 cd carrent-api
-npm install
-npm run start:dev
+ npm run start:dev
 
-#Bash
-npm install
-npm run start:dev
-
-Swagger:
+### Swagger:
 http://localhost:3000/api
 
 ## Baza danych
-Projekt korzysta z PostgreSQL na platformie Supabase hasło do niego Morderca1332
+Projekt korzysta z PostgreSQL na platformie Supabase 
+https://supabase.com/dashboard/project/boamvacyqlcwmaucbmcq/editor/17546?schema=public
+
 
 
 
