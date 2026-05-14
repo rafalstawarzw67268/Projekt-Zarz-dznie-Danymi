@@ -1,0 +1,432 @@
+:root {
+    --black: #111;
+    --orange: #ff8500;
+    --gray: #f4f4f4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--gray);
+    color: #222;
+}
+
+.container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+
+/* Górny pasek */
+
+.topbar {
+    background: #0e0e0e;
+    color: white;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Header i menu */
+
+.header {
+    background: #151515;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px #0007;
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 13px;
+    border-radius: 4px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.nav a:hover,
+.nav a.active {
+    background: var(--orange);
+    color: #111;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(90deg, #000d, #0007), #222;
+    min-height: 520px;
+    color: white;
+}
+
+.hero .container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0 0 15px;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #eee;
+}
+
+/* Przyciski */
+
+.btn {
+    display: inline-block;
+    background: var(--orange);
+    color: #111;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 4px;
+    font-weight: 800;
+    border: none;
+    cursor: pointer;
+}
+
+.btn.dark {
+    background: #111;
+    color: white;
+}
+
+/* Box rezerwacji */
+
+.booking-box {
+    background: var(--orange);
+    padding: 28px;
+    border-radius: 0 0 18px 18px;
+    color: #111;
+    box-shadow: 0 10px 25px #0005;
+}
+
+.booking-box h2 {
+    margin-top: 0;
+    text-transform: uppercase;
+    color: white;
+    font-size: 25px;
+}
+
+.form-grid {
+    display: grid;
+    gap: 12px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 15px;
+    background: white;
+}
+
+/* Sekcje */
+
+.section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.section-title p {
+    color: #666;
+}
+
+/* Zalety */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 15px #0001;
+}
+
+.icon {
+    font-size: 34px;
+    color: var(--orange);
+}
+
+/* Samochody */
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.car-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #0002;
+    display: flex;
+    flex-direction: column;
+}
+
+.car-photo {
+    height: 190px;
+    background: linear-gradient(135deg, #222, #444);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    font-weight: 700;
+}
+
+.car-photo small {
+    display: block;
+    color: #ff9f1c;
+    margin-top: 6px;
+}
+
+.car-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.car-card h3 {
+    margin: 0;
+    font-size: 23px;
+}
+
+.badge {
+    display: inline-block;
+    background: #111;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.specs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    color: #555;
+    font-size: 14px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--orange);
+}
+
+.price small {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Tabela */
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 5px 18px #0001;
+}
+
+.table th {
+    background: #111;
+    color: white;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Kontakt */
+
+.contact-panel {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 18px #0001;
+}
+
+/* Informacja */
+
+.notice {
+    background: #fff3df;
+    border-left: 5px solid var(--orange);
+    padding: 15px;
+    margin: 20px 0;
+}
+
+/* Filtry */
+
+.filters {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.filters button {
+    border: 1px solid #ddd;
+    background: white;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+.filters button.active,
+.filters button:hover {
+    background: var(--orange);
+    color: #111;
+}
+
+/* Wynik rezerwacji */
+
+.result {
+    background: #111;
+    color: white;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 12px;
+}
+
+/* Stopka */
+
+.footer {
+    background: #111;
+    color: white;
+    padding: 45px 0 20px;
+    margin-top: 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin: 8px 0;
+}
+
+.footer h3 {
+    color: var(--orange);
+}
+
+.copy {
+    text-align: center;
+    color: #aaa;
+    border-top: 1px solid #333;
+    margin-top: 25px;
+    padding-top: 18px;
+}
+
+/* Responsywność */
+
+@media (max-width: 900px) {
+    .hero .container {
+        grid-template-columns: 1fr;
+    }
+
+    .features,
+    .cars-grid,
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 600px) {
+    .features,
+    .cars-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+}

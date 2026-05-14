@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARRENT - Wypożyczalnia samochodów</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="topbar">
+        <div class="container">
+            <span>☎ 500 600 700 | ✉ kontakt@carrent.pl</span>
+            <span>Wynajem krótko i długoterminowy</span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">
+                CAR<span>RENT</span>
+            </a>
+
+            <nav class="nav">
+                <a class="active" href="index.html">Strona główna</a>
+                <a href="flota.html">Flota</a>
+                <a href="cennik.html">Cennik</a>
+                <a href="rezerwacja.html">Rezerwacja</a>
+                <a href="kontakt.html">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+
+            <div>
+                <h1>Wypożyczalnia samochodów</h1>
+
+                <p>
+                    Wynajem aut osobowych, SUV, premium i dostawczych.
+                    Wybierz pojazd, sprawdź cenę i przygotuj rezerwację online.
+                </p>
+
+                <a class="btn" href="flota.html">Zobacz flotę</a>
+                <a class="btn dark" href="rezerwacja.html">Rezerwacja</a>
+            </div>
+
+            <div class="booking-box">
+                <h2>Szybka rezerwacja</h2>
+
+                <form class="form-grid" action="rezerwacja.html">
+                    <select name="typ">
+                        <option>Samochód miejski</option>
+                        <option>Kompakt</option>
+                        <option>SUV</option>
+                        <option>Premium</option>
+                        <option>Dostawczy / Bus</option>
+                    </select>
+
+                    <input type="text" placeholder="Miejsce odbioru, np. Rzeszów">
+
+                    <input type="date" placeholder="Data odbioru">
+
+                    <input type="date" placeholder="Data zwrotu">
+
+                    <button class="btn dark">
+                        Przejdź do rezerwacji
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Dlaczego my?</h2>
+
+                <p>
+                    Ponieważ posiadamy szroki wybór aut, jasny cennik i wygodną rezerwację online.
+                </p>
+            </div>
+
+            <div class="features">
+
+                <div class="feature">
+                    <div class="icon">🚗</div>
+
+                    <h3>Duża flota</h3>
+
+                    <p>
+                        Ponad 25 modeli aut z opisami i cenami .
+                    </p>
+                </div>
+
+                <div class="feature">
+                    <div class="icon">💰</div>
+
+                    <h3>Jasny cennik</h3>
+
+                    <p>
+                        Ceny zależne od długości wynajmu.
+                    </p>
+                </div>
+
+                <div class="feature">
+                    <div class="icon">📝</div>
+
+                    <h3>Rezerwacja</h3>
+
+                    <p>
+                        Formularz liczy cenę i pokazuje podsumowanie.
+                    </p>
+                </div>
+
+                <div class="feature">
+                    <div class="icon">🖼️</div>
+
+                    <h3>Zdjęcia Samochodów</h3>
+
+                    <p>
+                        Każdy model ma zdjęcie, które można łatwo zobaczyć.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section" style="background: #fff;">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Popularne samochody</h2>
+
+                <p>
+                    Fragment floty — pełna lista jest w zakładce Flota
+                </p>
+            </div>
+
+            <div id="carsList" data-limit="6" class="cars-grid">
+                <!-- Samochody są ładowane z pliku script.js -->
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer" id="kontakt">
+        <div class="container footer-grid">
+
+            <div>
+                <h3>
+                    CAR<span style="color: white;">RENT</span>
+                </h3>
+
+                <p>
+                CarRent to najlepsza wypożyczalnia samochodów w Rzeszowie! 
+                Oferujemy szeroki wybór aut osobowych, SUV, premium i dostawczych. 
+                Nasza flota jest nowoczesna i zadbana, a ceny konkurencyjne. 
+                Rezerwacja online jest szybka i wygodna. Skontaktuj się z nami już dziś i ciesz się komfortem jazdy z CarRent!
+            </div>
+
+            <div>
+                <h3>Menu</h3>
+
+                <a href="index.html">Strona główna</a>
+                <a href="flota.html">Flota</a>
+                <a href="cennik.html">Cennik</a>
+                <a href="rezerwacja.html">Rezerwacja</a>
+                <a href="kontakt.html">Kontakt</a>
+            </div>
+
+            <div>
+                <h3>Kontakt</h3>
+
+                <p>📍 Rzeszów, ul. Przykładowa 12</p>
+                <p>☎ 500 600 700</p>
+                <p>✉ kontakt@carrent.pl</p>
+                <p>Pon-Pt: 8:00-18:00</p>
+            </div>
+
+        </div>
+
+        <div class="container copy">
+            © 2026 CARRENT — projekt demonstracyjny
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

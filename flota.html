@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flota - CARRENT</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="container">
+            <span>☎ 500 600 700 | ✉ kontakt@carrent.pl</span>
+            <span>Wynajem krótko- i długoterminowy</span>
+        </div>
+    </div>
+    <header class="header">
+        <div class="container header-row">
+
+            <a class="logo" href="index.html">
+                CAR<span>RENT</span>
+            </a>
+            <nav class="nav">
+                <a href="index.html">Strona główna</a>
+                <a class="active" href="flota.html">
+                    Flota
+                </a>
+                <a href="cennik.html">Cennik</a>
+                <a href="rezerwacja.html">
+                    Rezerwacja
+                </a>
+                <a href="kontakt.html">
+                    Kontakt
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Nasza flota</h2>
+
+                <p>
+                    25 gotowych modeli z opisami,
+                    danymi i cenami.
+                </p>
+            </div>
+
+            <div class="filters">
+
+                <button class="active" data-filter="all">
+                    Wszystkie
+                </button>
+
+                <button data-filter="Miejskie">
+                    Miejskie
+                </button>
+
+                <button data-filter="Kompakt">
+                    Kompakt
+                </button>
+
+                <button data-filter="Sedan">
+                    Sedan
+                </button>
+
+                <button data-filter="SUV">
+                    SUV
+                </button>
+
+                <button data-filter="Premium">
+                    Premium
+                </button>
+
+                <button data-filter="Dostawcze">
+                    Dostawcze
+                </button>
+
+            </div>
+
+            <div id="carsList" class="cars-grid">
+
+                <!-- Samochody są ładowane z script.js -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer" id="kontakt">
+
+        <div class="container footer-grid">
+
+            <div>
+                <h3>
+                    CAR<span style="color: white;">
+                        RENT
+                    </span>
+                </h3>
+
+                <p>
+                    Przykładowa strona wypożyczalni samochodów.
+                </p>
+            </div>
+
+            <div>
+
+                <h3>Menu</h3>
+
+                <a href="index.html">
+                    Strona główna
+                </a>
+
+                <a href="flota.html">
+                    Flota
+                </a>
+
+                <a href="cennik.html">
+                    Cennik
+                </a>
+
+                <a href="rezerwacja.html">
+                    Rezerwacja
+                </a>
+
+                <a href="kontakt.html">
+                    Kontakt
+                </a>
+
+            </div>
+
+            <div>
+
+                <h3>Kontakt</h3>
+
+                <p>
+                    📍 Rzeszów,
+                    ul. Przykładowa 12
+                </p>
+
+                <p>
+                    ☎ 500 600 700
+                </p>
+
+                <p>
+                    ✉ kontakt@carrent.pl
+                </p>
+
+                <p>
+                    Pon-Pt: 8:00-18:00
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

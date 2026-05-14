@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kontakt - CARRENT</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Górny pasek -->
+
+    <div class="topbar">
+        <div class="container">
+
+            <span>
+                ☎ 500 600 700 |
+                ✉ kontakt@carrent.pl
+            </span>
+
+            <span>
+                Wynajem krótko- i długoterminowy
+            </span>
+
+        </div>
+    </div>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="container header-row">
+
+            <a class="logo" href="index.html">
+                CAR<span>RENT</span>
+            </a>
+
+            <nav class="nav">
+
+                <a href="index.html">
+                    Strona główna
+                </a>
+
+                <a href="flota.html">
+                    Flota
+                </a>
+
+                <a href="cennik.html">
+                    Cennik
+                </a>
+
+                <a href="rezerwacja.html">
+                    Rezerwacja
+                </a>
+
+                <a class="active" href="kontakt.html">
+                    Kontakt
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Sekcja kontakt -->
+
+    <section class="section">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>Kontakt</h2>
+
+                <p>
+                    Kontakt znajduje się też zawsze
+                    na dole każdej podstrony.
+                </p>
+
+            </div>
+
+            <div style="
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 25px;
+            ">
+
+                <!-- Dane firmy -->
+
+                <div class="contact-panel">
+
+                    <h3>
+                        Dane wypożyczalni
+                    </h3>
+
+                    <p>
+                        <strong>
+                            CARRENT - Wypożyczalnia samochodów
+                        </strong>
+                    </p>
+
+                    <p>
+                        📍 Rzeszów,
+                        ul. Przykładowa 12
+                    </p>
+
+                    <p>
+                        ☎ 500 600 700
+                    </p>
+
+                    <p>
+                        ✉ kontakt@carrent.pl
+                    </p>
+
+                    <p>
+                        Godziny otwarcia:
+                        poniedziałek-piątek 8:00-18:00,
+                        sobota 9:00-14:00
+                    </p>
+
+                </div>
+
+                <!-- Formularz -->
+
+                <div class="contact-panel">
+
+                    <h3>
+                        Formularz kontaktowy
+                    </h3>
+                <form id="contactForm" class="form-grid">
+
+                    <input
+                        id="contactName"
+                        type="text"
+                        placeholder="Imię i nazwisko"
+                    >
+
+                    <input
+                        id="contactEmail"
+                        type="email"
+                        placeholder="Adres e-mail"
+                    >
+
+                    <textarea
+                        id="contactMessage"
+                        rows="7"
+                        placeholder="Treść wiadomości"
+                    ></textarea>
+
+                    <button
+                        class="btn"
+                        type="submit"
+                    >
+                        Wyślij wiadomość
+                    </button>
+
+                </form>
+            </div>
+        </div>
+        /div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer" id="kontakt">
+
+        <div class="container footer-grid">
+
+            <!-- Logo -->
+
+            <div>
+
+                <h3>
+                    CAR<span style="color:white;">
+                        RENT
+                    </span>
+                </h3>
+
+                <p>
+                    Projekt strony wypożyczalni samochodów.
+                </p>
+            </div>
+
+            <!-- Menu -->
+
+            <div>
+
+                <h3>Menu</h3>
+
+                <a href="index.html">
+                    Strona główna
+                </a>
+
+                <a href="flota.html">
+                    Flota
+                </a>
+
+                <a href="cennik.html">
+                    Cennik
+                </a>
+
+                <a href="rezerwacja.html">
+                    Rezerwacja
+                </a>
+
+                <a href="kontakt.html">
+                    Kontakt
+                </a>
+
+            </div>
+
+            <!-- Kontakt -->
+
+            <div>
+
+                <h3>Kontakt</h3>
+
+                <p>
+                    📍 Rzeszów,
+                    ul. Przykładowa 12
+                </p>
+
+                <p>
+                    ☎ 500 600 700
+                </p>
+
+                <p>
+                    ✉ kontakt@carrent.pl
+                </p>
+
+                <p>
+                    Pon-Pt: 8:00-18:00
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="container copy">
+            © 2026 CARRENT — projekt demonstracyjny
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

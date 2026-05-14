@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Car {
+  id          Int    @id @default(autoincrement())
+  name        String
+  category    String
+  seats       Int
+  gearbox     String
+  fuel        String
+  year        Int
+  mileage     String
+  description String
+  image       String
+
+  price1_3    Int
+  price4_7    Int
+  price8_14   Int
+  price15plus Int
+
+  reservations Reservation[]
+}
+
+model Reservation {
+  id             Int    @id @default(autoincrement())
+  carId          Int
+  customerName   String
+  phone          String
+  pickupLocation String
+  startDate      String
+  endDate        String
+  status         String
+
+  car Car @relation(fields: [carId], references: [id])
+}
